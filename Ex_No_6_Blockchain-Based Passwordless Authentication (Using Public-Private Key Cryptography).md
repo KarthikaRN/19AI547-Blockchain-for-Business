@@ -1,4 +1,9 @@
 # Experiment 6: Blockchain-Based Passwordless Authentication (Using Public-Private Key Cryptography)
+
+# NAME : TAMIZHAN B
+# REF NO: 212225230283
+
+
 # Aim:
 To implement a secure passwordless authentication system using public-private key cryptography on Ethereum. This prevents phishing and password leaks.
 
@@ -113,4 +118,9 @@ Uses Ethereum's built-in cryptographic functions.
 
 Inspired by Web3 login solutions like MetaMask authentication.
 
+# OUTPUT:
+
+<img width="1920" height="1200" alt="ex7" src="https://github.com/user-attachments/assets/e21a2feb-32a9-4777-bb95-4e13c4299c96" />
+
 # RESULT: 
+Hence we implemented code for Blockchain-Based Passwordless Authentication (Using Public-Private Key Cryptography)
